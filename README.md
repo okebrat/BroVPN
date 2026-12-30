@@ -98,3 +98,5 @@ Telegram va 3x-ui o'rniga soxta serverlar ishlatiladi, tashqariga hech narsa yub
 VPN xizmatini ko'rsatish yoki sotish ayrim davlatlarda litsenziya talab qiladi yoki cheklangan. Qonun talablarini o'zingiz tekshiring.
 
 Litsenziya: MIT. 3x-ui alohida loyiha (GPL-3.0), uning kodi bu yerda yo'q, o'rnatuvchi uni rasmiy manbadan oladi.
+
+Muallif: [okebrat](https://github.com/okebrat)
