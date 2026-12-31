@@ -1,0 +1,26 @@
+name: BroVPN tests
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  flow:
+    name: Fake Telegram and 3x-ui flow
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Check out code
+        uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Check prerequisites
+        run: |
+          python3 --version
+          openssl version
+      - name: Run local flow tests
+        run: env -u XUI_URL -u XUI_TOKEN python3 tests/test_flow.py
